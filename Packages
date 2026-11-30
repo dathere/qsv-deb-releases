@@ -15,16 +15,16 @@ Description: A Blazing-Fast Data-wrangling toolkit.
  A high performance CSV data-wrangling toolkit.
 
 Package: qsv
-Version: 29.0.0-1
+Version: 30.0.0-1
 Architecture: amd64
 Maintainer: Konstantin Sivakov <konstantin@datHere.com>
-Installed-Size: 29030
+Installed-Size: 29590
 Depends: libc6 (>= 2.34)
 Filename: ./qsv.deb
-Size: 8181732
-MD5sum: 7c6001cd966d6a5198e95d7f58c9e75d
-SHA1: 0976283b308152903e93c76f38f9f128cb3a03a7
-SHA256: a689e6b5b52184af90911ece8b503684e3936dea30c7f17f876a3d80fe65e6ff
+Size: 8302692
+MD5sum: 7e7cb9d225041dac157bab0605279792
+SHA1: 1bdf75a32371472005d7bf296a25982e7f79cb3f
+SHA256: 863cbfefe217258e905ece0b4ab00b9c9216649aaaf881d3b3aef038ab8aad44
 Section: utility
 Priority: optional
 Homepage: https://qsv.dathere.com
@@ -32,16 +32,16 @@ Description: A Blazing-Fast Neuro-symbolic Data-wrangling toolkit.
  A high performance CSV data-wrangling toolkit.
 
 Package: qsv-datapusher-plus
-Version: 29.0.0-1
+Version: 30.0.0-1
 Architecture: amd64
 Maintainer: Konstantin Sivakov <konstantin@datHere.com>
-Installed-Size: 97649
+Installed-Size: 102304
 Depends: libc6 (>= 2.34)
 Filename: ./qsvdp.deb
-Size: 24196992
-MD5sum: 65aa411ecf120d3bda96c47bd371d8d8
-SHA1: ddfe154f17c5a9f98931f2ed2425203a3afcbfdf
-SHA256: 83b92cb6eabbdb43aba479ebc339d7f13c1ffccf7333cab6a7952dd65ecdd57f
+Size: 25175548
+MD5sum: 0339972b081b56990305f51ea0068f23
+SHA1: e635a7c0d9f7e1d3f9ec85eb76edd5a0c21e61c9
+SHA256: d14220610af8342b86635511777ea71285da369c9c9198e556928d8f00d463bf
 Section: utility
 Priority: optional
 Homepage: https://qsv.dathere.com
@@ -49,16 +49,16 @@ Description: A Blazing-Fast Neuro-symbolic Data-wrangling toolkit.
  A high performance CSV data-wrangling toolkit.
 
 Package: qsv-lite
-Version: 29.0.0-1
+Version: 30.0.0-1
 Architecture: amd64
 Maintainer: Konstantin Sivakov <konstantin@datHere.com>
-Installed-Size: 23630
+Installed-Size: 24175
 Depends: libc6 (>= 2.34)
 Filename: ./qsvlite.deb
-Size: 6525056
-MD5sum: f3de5b46ff8397aea64792f5e6ac9f85
-SHA1: 02f436cfd5c861a860d524d13e65d854de10ccdb
-SHA256: 798d350618cb18d41467938b7f22ef1bd7aa5d014c9032186e42622cf4389cc1
+Size: 6614364
+MD5sum: 511049d83b3dda072b2d0c92347050ea
+SHA1: 2e18192078a52bbc8d10ee1ef13d97a9ef5e4e0b
+SHA256: 93bff121c4bbc63c8729523baf9d053e3634a88e1e0cda174bf4a3d459e1c557
 Section: utility
 Priority: optional
 Homepage: https://qsv.dathere.com
